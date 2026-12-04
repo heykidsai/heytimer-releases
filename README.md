@@ -19,7 +19,7 @@ These links always lead to the newest version. What changed in each version is o
 
 1. Open the downloaded zip; it unpacks to `HeyTimer.app`.
 2. Move `HeyTimer.app` into the **Applications** folder. If an earlier HeyTimer is there, replace it; your projects and recorded time are kept.
-3. Open HeyTimer. The app is not notarized by Apple yet, so macOS stops the first start: open **System Settings → Privacy & Security**, scroll down to the message about HeyTimer and choose **Open Anyway**. This is needed once.
+3. Open HeyTimer. The app is signed and notarized by Apple; macOS asks once whether to open an app downloaded from the internet.
 
 ### Windows
 
