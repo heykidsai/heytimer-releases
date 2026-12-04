@@ -2,7 +2,9 @@
 
 ## Reporting a vulnerability
 
-Write to **security@heylabsai.com**. Please do not open a public issue for it, and give us time to fix it before you tell others.
+Use [**Report a vulnerability**](https://github.com/heykidsai/heytimer-releases/security/advisories/new) on the Security page of heykidsai/heytimer-releases: what you write there reaches us alone. Without a GitHub account, write to **security@heylabsai.com**.
+
+Please do not open a public issue for it, and give us time to fix it before you tell others.
 
 It helps to have:
 
