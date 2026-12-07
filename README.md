@@ -1,6 +1,6 @@
 # HeyTimer
 
-HeyTimer is a time tracker for macOS and Windows by [HeyLabs, Inc.](https://heylabsai.com) It lives in the menu bar or the system tray, keeps time per project, and can track your Claude Code sessions by itself.
+HeyTimer is a time tracker for macOS and Windows by [HeyLabs, Inc.](https://heylabsai.com) It lives in the menu bar or the system tray, keeps time per project, and can track your Claude Code and Codex sessions and your Cursor (Grok Build) conversations by itself.
 
 This repository holds the downloads and the release notes. It has no source code.
 
@@ -30,11 +30,22 @@ These links always lead to the newest version. What changed in each version is o
 
 ## Updates
 
-From version 1.11.0 HeyTimer updates itself. It looks for a new version when it starts and every six hours and downloads it; **Settings** then shows **Restart to Update**, and without it the version is installed the next time the app starts. Timers that run keep running across the restart.
+From version 1.11.0 HeyTimer updates itself. It looks for a new version when it starts and every six hours and downloads it; **Settings → About** then shows **Restart to Update**, and without it the version is installed the next time the app starts. Timers that run keep running across the restart.
 
-**Settings → Automatic Updates** turns the app's own checks off. **Check for Updates** works either way.
+**Automatic Updates**, in the same card under **Check for Updates**, turns the app's own checks off. **Check for Updates** works either way.
+
+A copy one version behind downloads a small update of about a megabyte; a copy further behind downloads the newest full version at once.
 
 A version before 1.11.0 does not update itself: install the newest version once by hand, as above.
+
+## Uninstall
+
+From version 1.24.0 an uninstall stops the running timers, keeps one last copy of your data, and takes HeyTimer's hooks out of Claude Code, Codex and Cursor; everything else in their settings stays as it was.
+
+* **Windows**: remove HeyTimer under **Settings → Apps**, like any other app. The uninstaller does the rest by itself.
+* **macOS**: use **Settings → About → Uninstall…** in HeyTimer. It does the same and moves the app to the Trash. macOS tells an app nothing when it is dragged to the Trash, so dragging it there leaves the hooks in place.
+
+Your projects and recorded time stay on the machine either way: installing HeyTimer again finds them as they were left.
 
 ## The other files of a release
 
