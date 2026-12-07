@@ -28,6 +28,6 @@ The newest release. An installed app looks for it by itself and installs it, so 
 
 ## How the releases are made
 
-*   The macOS app is signed with a Developer ID certificate and notarized by Apple. The Windows app is not signed yet.
+*   The macOS app is signed with a Developer ID certificate and notarized by Apple. The Windows app and its installer are signed as HeyLabs, Inc. through Azure Artifact Signing, from version 1.25.0 on; the release stops before it is published if a signature is missing or not valid.
 *   The release workflow names the actions it uses by commit, takes packages from nuget.org alone, and gives the token that can publish a release only to the job that publishes it.
 *   Dependabot proposes newer versions of the packages and the actions every week; each proposal runs the tests before anyone merges it.

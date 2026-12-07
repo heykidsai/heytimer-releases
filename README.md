@@ -24,7 +24,7 @@ These links always lead to the newest version. What changed in each version is o
 ### Windows
 
 1. Run `HeyTimer-win-x64-Setup.exe`. It installs HeyTimer for your user account, without administrator rights, and starts it.
-2. The installer is not signed yet, so Windows may show "Windows protected your PC": choose **More info**, then **Run anyway**.
+2. From version 1.25.0 the installer and the app are signed by HeyLabs, Inc. Windows may still show "Windows protected your PC" for a while, until enough people have installed a version signed this way: choose **More info**, check that the publisher is **HeyLabs, Inc.**, then **Run anyway**.
 
 `HeyTimer-win-x64-Portable.zip` is the same app without an installer, for running from a folder of your choice.
 
