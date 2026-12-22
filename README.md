@@ -1,6 +1,6 @@
 # HeyTimer
 
-HeyTimer is a time tracker for macOS and Windows by [HeyLabs, Inc.](https://heylabsai.com) It lives in the menu bar or the system tray, keeps time per project, and can track your Claude Code and Codex sessions and your Cursor (Grok Build) conversations by itself.
+HeyTimer is a time tracker for macOS, Windows and Linux by [HeyLabs, Inc.](https://heylabsai.com) It lives in the menu bar or the system tray, keeps time per project, and can track your Claude Code, Codex, Cursor (Grok Build), Antigravity and GitHub Copilot sessions by itself.
 
 This repository holds the downloads and the release notes. It has no source code.
 
@@ -10,6 +10,7 @@ This repository holds the downloads and the release notes. It has no source code
 | --- | --- |
 | macOS, Apple silicon (macOS 11 or later) | [HeyTimer-osx-arm64-Portable.zip](https://github.com/heykidsai/heytimer-releases/releases/latest/download/HeyTimer-osx-arm64-Portable.zip) |
 | Windows, 64-bit | [HeyTimer-win-x64-Setup.exe](https://github.com/heykidsai/heytimer-releases/releases/latest/download/HeyTimer-win-x64-Setup.exe) |
+| Linux, 64-bit Intel and AMD (x64) | [HeyTimer-linux-x64.AppImage](https://github.com/heykidsai/heytimer-releases/releases/latest/download/HeyTimer-linux-x64.AppImage) |
 
 These links always lead to the newest version. What changed in each version is on the [releases page](https://github.com/heykidsai/heytimer-releases/releases).
 
@@ -28,6 +29,14 @@ These links always lead to the newest version. What changed in each version is o
 
 `HeyTimer-win-x64-Portable.zip` is the same app without an installer, for running from a folder of your choice.
 
+### Linux
+
+1. Put `HeyTimer-linux-x64.AppImage` where it can stay, such as a folder of your own; HeyTimer replaces this file when it updates.
+2. Allow it to run: in the file's properties, or with `chmod +x HeyTimer-linux-x64.AppImage`.
+3. Open it. HeyTimer adds itself to the menu of applications at its first start. If you move the file later, open it once from its new place.
+
+On a desktop that shows no tray icons (GNOME without its AppIndicator extension) closing the window minimizes it instead.
+
 ## Updates
 
 From version 1.11.0 HeyTimer updates itself. It looks for a new version when it starts and every six hours and downloads it; **Settings → About** then shows **Restart to Update**, and without it the version is installed the next time the app starts. Timers that run keep running across the restart.
@@ -40,10 +49,11 @@ A version before 1.11.0 does not update itself: install the newest version once 
 
 ## Uninstall
 
-From version 1.24.0 an uninstall stops the running timers, keeps one last copy of your data, and takes HeyTimer's hooks out of Claude Code, Codex and Cursor; everything else in their settings stays as it was.
+From version 1.24.0 an uninstall stops the running timers, keeps one last copy of your data, and takes HeyTimer's hooks out of the coding assistants; everything else in their settings stays as it was.
 
 * **Windows**: remove HeyTimer under **Settings → Apps**, like any other app. The uninstaller does the rest by itself.
-* **macOS**: use **Settings → About → Uninstall…** in HeyTimer. It does the same and moves the app to the Trash. macOS tells an app nothing when it is dragged to the Trash, so dragging it there leaves the hooks in place.
+* **macOS**: use **Settings → Data and backup → Uninstall…** in HeyTimer. It does the same and moves the app to the Trash. macOS tells an app nothing when it is dragged to the Trash, so dragging it there leaves the hooks in place.
+* **Linux**: use **Settings → Data and backup → Uninstall…** in HeyTimer. It does the same and moves the AppImage to the Trash.
 
 Your projects and recorded time stay on the machine either way: installing HeyTimer again finds them as they were left.
 
